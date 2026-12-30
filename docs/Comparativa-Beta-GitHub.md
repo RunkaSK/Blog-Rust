@@ -1,8 +1,14 @@
+[← Blog-Rust](../README.md) · [Notas de la beta](../RELEASE.md)
+
 # Blog-Rust Beta frente al Bloc de notas de Windows
 
 Windows 11 compilación 26300 · 11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz · Bloc de notas 11.2609.11.0
 
+[Apertura y memoria](#apertura-y-memoria) · [Navegación y CPU](#navegación-y-cpu) · [Método](#método) · [Pruebas adicionales](#pruebas-adicionales)
+
 ## Apertura y memoria
+
+Los valores son medianas. Los guiones indican que la prueba inicial terminó sin una medición válida. Para 50 y 100 MiB, consulta las [pruebas con espera ampliada](#pruebas-adicionales).
 
 | Archivo | Apertura Blog-Rust (ms) | Apertura Windows (ms) | RAM Blog-Rust (MiB) | RAM Windows (MiB) | Rondas Blog-Rust / Windows |
 |---|---:|---:|---:|---:|---:|

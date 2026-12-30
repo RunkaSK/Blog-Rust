@@ -1,55 +1,67 @@
 <p align="center">
-  <img src="assets/blog-rust.png" width="96" height="96" alt="Icono de Blog-Rust">
+  <img src="assets/blog-rust.png" width="72" alt="">
 </p>
 
 <h1 align="center">Blog-Rust</h1>
 
-<p align="center"><strong>Bloc de notas y editor de código para Windows, escrito en Rust.</strong></p>
-<p align="center"><code>BETA PÚBLICA</code> · <code>WINDOWS x64</code> · <code>EXE PORTÁTIL</code></p>
 <p align="center">
-  <a href="https://github.com/TU-USUARIO/Blog-Rust/releases/tag/v0.1.0-beta"><strong>↓ Descargar beta</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#rendimiento">Ver rendimiento</a>
+  <strong>Un bloc de notas para Windows 10 y 11, escrito en Rust.</strong><br>
+  Organiza tus apuntes en pestañas, busca en todas a la vez y retoma tus borradores al volver.
 </p>
 
 <p align="center">
-  <img src="assets/blog-rust-tema-oscuro.png" width="800" alt="Blog-Rust en tema oscuro con una nota, títulos, viñetas y varias pestañas">
+  <a href="#primeros-pasos">Primeros pasos</a> &nbsp; · &nbsp;
+  <a href="docs/Guia-de-desarrollo.md#atajos-de-teclado">Atajos</a> &nbsp; · &nbsp;
+  <a href="#rendimiento">Rendimiento</a> &nbsp; · &nbsp;
+  <a href="docs/Guia-de-desarrollo.md#compilar">Compilación</a>
 </p>
 
-<details>
-  <summary>Ver capturas del modo Código y de búsqueda</summary>
+<p align="center">
+  <a href="assets/blog-rust-tema-oscuro.png">
+    <img src="assets/blog-rust-tema-oscuro.png" width="860" alt="Cuaderno de proyecto en tema oscuro con títulos, cursiva, una lista y tres pestañas abiertas">
+  </a>
+</p>
 
-  <h3>Modo Código</h3>
-  <img src="assets/blog-rust-modo-codigo.png" width="800" alt="Editor de Rust con números de línea y resaltado de sintaxis">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/blog-rust-busqueda.png"><img src="assets/blog-rust-busqueda.png" alt="Búsqueda de la palabra borrador en tema claro con cuatro resultados entre las pestañas"></a>
+      <br><br>
+      <strong>Búsqueda entre pestañas</strong>
+      <p>Pulsa <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>F</kbd> para encontrar una frase aunque hayas olvidado en qué nota la escribiste.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/blog-rust-modo-codigo.png"><img src="assets/blog-rust-modo-codigo.png" alt="Archivo resumen.rs en modo Código con líneas numeradas, guías de sangría y sintaxis de Rust resaltada"></a>
+      <br><br>
+      <strong>Modo Código</strong>
+      <p>Abre un archivo <code>.rs</code> o <code>.py</code> junto a tus notas. El editor reconoce el lenguaje y activa el resaltado, la numeración y la sangría automática.</p>
+    </td>
+  </tr>
+</table>
 
-  <h3>Búsqueda entre pestañas</h3>
-  <img src="assets/blog-rust-busqueda.png" width="800" alt="Tema claro y búsqueda de borrador con cuatro coincidencias en las pestañas abiertas">
-</details>
+## Primeros pasos
 
-## Funciones
+Para probar la [beta](RELEASE.md) en **Windows x64**, [compila el proyecto con Rust](docs/Guia-de-desarrollo.md#compilar) y abre `target\release\bloc-claro.exe`.
 
-- **Pestañas** para abrir varios archivos en una ventana, fijarlos y reabrir los que cerraste.
-- **Formato visual** con títulos, listas, negrita, cursiva y tachado. Blog-Rust conserva los estilos localmente y guarda los archivos .txt como texto plano.
-- **Modo Código** con detección por extensión, números de línea, resaltado de sintaxis y sangría automática.
-- **Búsqueda** entre pestañas, temas claro y oscuro y recuperación de borradores.
+1. **Crea una nota** con <kbd>Ctrl</kbd> + <kbd>N</kbd> o arrastra uno o varios archivos desde el Explorador.
+2. **Dale formato** con títulos, listas y negritas. Al guardar con <kbd>Ctrl</kbd> + <kbd>S</kbd>, el archivo `.txt` conserva el texto plano. [Los estilos se guardan en el equipo](docs/Guia-de-desarrollo.md#formato-y-archivos-de-texto).
+3. **Organiza tus pestañas** arrastrándolas. Haz clic derecho para fijar una nota o duplicarla en un borrador.
+4. **Recupera una versión anterior** desde **Archivo → Historial de borradores**. Puedes revisarla en otra pestaña antes de decidir qué guardar.
+
+[Guía de uso](docs/Guia-de-desarrollo.md) · [Lenguajes y ajustes del modo Código](docs/Guia-de-desarrollo.md#modo-código) · [Sesión y recuperación](docs/Guia-de-desarrollo.md#sesión-y-recuperación)
 
 ## Rendimiento
 
-| Prueba | Blog-Rust | Bloc de notas de Windows |
-|:---|---:|---:|
-| Abrir un archivo de 4 KiB | **87 ms** | 437 ms |
-| Abrir un archivo de 5 MiB | **515 ms** | 621 ms |
-| Abrir un archivo de 10 MiB | 934 ms | **683 ms** |
+En las pruebas con archivos de 10 MiB, Blog-Rust usó menos memoria y tardó más en abrir el documento que el Bloc de notas de Windows.
+
+| Medición | Blog-Rust | Bloc de notas de Windows |
+| :--- | ---: | ---: |
+| Apertura de 4 KiB | **87 ms** | 437 ms |
+| Apertura de 5 MiB | **515 ms** | 621 ms |
+| Apertura de 10 MiB | 934 ms | **683 ms** |
 | RAM residente con 10 MiB abiertos | **70,7 MiB** | 185,7 MiB |
-| Salto del cursor en el mismo archivo de 10 MiB | **4,14 ms** | 11,44 ms |
+| Salto del cursor en 10 MiB | **4,14 ms** | 11,44 ms |
 
-Medianas en el mismo equipo con Windows 11 y un Intel Core i5-11400F. Se hicieron diez rondas por editor para 4 KiB y 10 MiB, y tres para 5 MiB. La prueba ampliada de 100 MiB midió 10,30 s en Blog-Rust y 3,06 s en el Bloc de notas en una ronda por editor. [Metodología, resultados completos y datos originales](docs/Comparativa-Beta-GitHub.md).
+Medianas en Windows 11 con un Intel Core i5-11400F. Se hicieron diez rondas por editor para 4 KiB y 10 MiB, y tres para 5 MiB.
 
-## Empezar
-
-Descarga **Blog-Rust.exe** desde la beta y ábrelo. Usa **+** para crear una pestaña o arrastra un archivo sobre el editor. Para editar un documento como código, abre un archivo con una extensión reconocida, como .rs o .py.
-
-
-## Desarrollo
-
-[Guía de compilación, atajos y detalles del editor](docs/Guia-de-desarrollo.md).
+[Ver la metodología, los datos originales y las pruebas de hasta 100 MiB](docs/Comparativa-Beta-GitHub.md)
