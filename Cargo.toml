@@ -1,0 +1,8 @@
+[package]
+name = "bloc-claro"
+version = "1.0.0"
+edition = "2021"
+
+[profile.release]
+strip = true
+panic = "abort"

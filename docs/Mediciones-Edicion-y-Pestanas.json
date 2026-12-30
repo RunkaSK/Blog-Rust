@@ -1,0 +1,93 @@
+{
+  "typing": [
+    {
+      "app": "Rust",
+      "round": 1,
+      "median_ms": 0.5991000002723013,
+      "p95_ms": 0.9188000003632624
+    },
+    {
+      "app": "Windows",
+      "round": 1,
+      "median_ms": 2.7203999998164363,
+      "p95_ms": 3.8430999998126936
+    },
+    {
+      "app": "Windows",
+      "round": 2,
+      "median_ms": 2.5189999998929125,
+      "p95_ms": 4.875699999956851
+    },
+    {
+      "app": "Rust",
+      "round": 2,
+      "median_ms": 0.5802000000585394,
+      "p95_ms": 1.6006999999262916
+    },
+    {
+      "app": "Rust",
+      "round": 3,
+      "median_ms": 0.5738999998357031,
+      "p95_ms": 0.9249999998246494
+    },
+    {
+      "app": "Windows",
+      "round": 3,
+      "median_ms": 2.723849999711092,
+      "p95_ms": 4.067899999881774
+    }
+  ],
+  "tabs": [
+    {
+      "app": "Rust",
+      "values": [
+        {
+          "tabs": 10,
+          "batch_ms": 74.95209999979124,
+          "WS_MiB": 17.80078125
+        },
+        {
+          "tabs": 25,
+          "batch_ms": 107.13190000024042,
+          "WS_MiB": 18.09375
+        },
+        {
+          "tabs": 50,
+          "batch_ms": 160.48259999979564,
+          "WS_MiB": 18.61328125
+        },
+        {
+          "tabs": 100,
+          "batch_ms": 308.36749999980384,
+          "WS_MiB": 19.625
+        }
+      ]
+    },
+    {
+      "app": "Windows",
+      "error": "Sin recuento comparable de pestañas con este método"
+    }
+  ],
+  "large_recheck": [
+    {
+      "app": "Windows",
+      "KiB": 51200,
+      "length_ms": 1732.9897999998138
+    },
+    {
+      "app": "Rust",
+      "KiB": 51200,
+      "length_ms": 5674.057000000175
+    },
+    {
+      "app": "Windows",
+      "KiB": 102400,
+      "length_ms": 3055.1565999999184
+    },
+    {
+      "app": "Rust",
+      "KiB": 102400,
+      "length_ms": 10299.164799999744
+    }
+  ]
+}
