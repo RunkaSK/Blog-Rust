@@ -5,7 +5,7 @@
 <h1 align="center">Blog-Rust</h1>
 
 <p align="center">
-  <strong>Un bloc de notas para Windows 10 y 11, escrito en Rust.</strong><br>
+  <strong>Un bloc de notas basado en Windows pero reconstruido en Rust.</strong><br>
   Organiza tus apuntes en pestañas, busca en todas a la vez y retoma tus borradores al volver.
 </p>
 
