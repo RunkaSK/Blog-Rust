@@ -13,7 +13,7 @@ Notas de la primera beta para Windows x64.
 
 ## Uso
 
-Si tienes el ejecutable de la beta, abre `Blog-Rust.exe`. Para generar tu propia copia, consulta la [guía de compilación](docs/Guia-de-desarrollo.md#compilar).
+[Descarga Blog-Rust.exe](https://github.com/RunkaSK/Blog-Rust/releases/download/v0.1.0-beta/Blog-Rust.exe) y sigue los [pasos de instalación en Windows](README.md#instalación-en-windows). Para generar tu propia copia, consulta la [guía de compilación](docs/Guia-de-desarrollo.md#compilar).
 
 Los documentos `.txt` se guardan como texto plano. Los estilos visuales se conservan localmente en Blog-Rust.
 

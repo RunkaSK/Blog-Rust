@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="#instalación-en-windows"><strong>Descargar e instalar</strong></a> &nbsp; · &nbsp;
   <a href="#primeros-pasos">Primeros pasos</a> &nbsp; · &nbsp;
   <a href="docs/Guia-de-desarrollo.md#atajos-de-teclado">Atajos</a> &nbsp; · &nbsp;
   <a href="#rendimiento">Rendimiento</a> &nbsp; · &nbsp;
@@ -39,9 +40,19 @@
   </tr>
 </table>
 
-## Primeros pasos
+## Instalación en Windows
 
-Para probar la [beta](RELEASE.md) en **Windows x64**, [compila el proyecto con Rust](docs/Guia-de-desarrollo.md#compilar) y abre `target\release\bloc-claro.exe`.
+**Windows 10 y 11 de 64 bits** · Versión beta portátil
+
+1. [**Descarga Blog-Rust.exe**](https://github.com/RunkaSK/Blog-Rust/releases/download/v0.1.0-beta/Blog-Rust.exe).
+2. Abre la carpeta **Descargas** y mueve `Blog-Rust.exe` a donde quieras conservarlo, por ejemplo, al **Escritorio**.
+3. Haz doble clic en **Blog-Rust.exe**. El editor se abre directamente y ya puedes escribir.
+
+Para volver a usarlo, abre el mismo archivo. Si quieres tenerlo siempre a mano, haz clic derecho en el ejecutable y elige **Anclar a Inicio**.
+
+**¿No empieza la descarga?** Inicia sesión en GitHub con una cuenta que tenga acceso al repositorio. Abre la [página de la beta](https://github.com/RunkaSK/Blog-Rust/releases/tag/v0.1.0-beta) y, en **Assets**, selecciona **Blog-Rust.exe**. Los archivos *Source code* contienen el código fuente.
+
+## Primeros pasos
 
 1. **Crea una nota** con <kbd>Ctrl</kbd> + <kbd>N</kbd> o arrastra uno o varios archivos desde el Explorador.
 2. **Dale formato** con títulos, listas y negritas. Al guardar con <kbd>Ctrl</kbd> + <kbd>S</kbd>, el archivo `.txt` conserva el texto plano. [Los estilos se guardan en el equipo](docs/Guia-de-desarrollo.md#formato-y-archivos-de-texto).
